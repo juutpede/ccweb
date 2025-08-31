@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Anonymous Webcam Chat</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin: 2rem; }
+    video { width: 45%; max-width: 300px; margin: 0.5rem; background: #000; }
+    #controls { margin: 1rem; }
+    #roomId { width: 200px; padding: 0.5rem; }
+    button { padding: 0.5rem 1rem; }
+  </style>
+</head>
+<body>
+  <h2>Anonymous Webcam Chat</h2>
+  <div id="controls">
+    <input id="roomId" placeholder="Enter room name" />
+    <button id="joinBtn">Join Room</button>
+  </div>
+  <div>
+    <video id="localVideo" autoplay muted playsinline></video>
+    <video id="remoteVideo" autoplay playsinline></video>
+  </div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
